@@ -1072,6 +1072,8 @@
   {
    "type": "article",
    "slug": "choose-monitor",
+   "status": "skip",
+   "note": "2026-12-16: 대표 검색어(혈압계 고르는 법·혈압계 추천 기준)를 /devices/가 이미 맡고 있어(KEYWORDS.md) 새 글을 쓰지 않음. 필요하면 /devices/ 보강으로 처리.",
    "cat": "measure",
    "title": "가정용 혈압계 고르는 법 — 상완형, 커프, 인증부터 확인",
    "keywords": [
@@ -1105,6 +1107,26 @@
     "/info/alcohol.html",
     "/info/taking-meds.html",
     "/info/low-bp.html"
+   ],
+   "status": "skip",
+   "note": "2026-12-16: 대표 검색어(혈압약 술)를 /food/meds-food-interactions(소제목 ‘혈압약과 술 — 마셔도 되나’)와 /info/year-end-drinking(같은 질문의 FAQ)이 이미 다루고 있어 새 글을 쓰지 않음. 필요하면 기존 글 보강으로 처리."
+  },
+  {
+   "type": "article",
+   "slug": "nosebleed-bp",
+   "cat": "symptom",
+   "title": "코피와 고혈압 — 코피가 나면 혈압부터 재야 할까",
+   "keywords": [
+    "코피 고혈압",
+    "혈압 높으면 코피",
+    "코피 원인"
+   ],
+   "persona": "갑자기 코피가 난 중장년",
+   "angle": "코피 원인 대부분 국소, 고혈압과 관계, 지혈법, 멈추지 않거나 반복·항응고제 복용 시 진료.",
+   "links": [
+    "/info/symptoms.html",
+    "/info/hypertensive-crisis.html",
+    "/info/drugs-raise-bp.html"
    ]
   },
   {
@@ -1124,24 +1146,6 @@
     "/info/exercise.html",
     "/info/lifestyle-effects.html",
     "/info/seasons.html"
-   ]
-  },
-  {
-   "type": "article",
-   "slug": "nosebleed-bp",
-   "cat": "symptom",
-   "title": "코피와 고혈압 — 코피가 나면 혈압부터 재야 할까",
-   "keywords": [
-    "코피 고혈압",
-    "혈압 높으면 코피",
-    "코피 원인"
-   ],
-   "persona": "갑자기 코피가 난 중장년",
-   "angle": "코피 원인 대부분 국소, 고혈압과 관계, 지혈법, 멈추지 않거나 반복·항응고제 복용 시 진료.",
-   "links": [
-    "/info/symptoms.html",
-    "/info/hypertensive-crisis.html",
-    "/info/drugs-raise-bp.html"
    ]
   },
   {
