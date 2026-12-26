@@ -162,6 +162,7 @@
 - [두부 스테이크와 버섯 소스](https://bareunbp.com/food/recipes/tofu-steak): 노릇하게 구운 두부에 간장을 줄인 버섯 소스를 올린 든든한 한 접시입니다.
 - [레몬 허브 고등어구이](https://bareunbp.com/food/recipes/grilled-mackerel): 자반 고등어 대신 생물 고등어에 레몬과 후추로 맛을 낸 구이입니다.
 - [버섯 들깨탕](https://bareunbp.com/food/recipes/mushroom-perilla-soup): 들깨가루의 고소함으로 소금을 줄인 버섯 탕입니다. 속이 편한 저녁으로 좋습니다.
+- [브로콜리 깨무침](https://bareunbp.com/food/recipes/broccoli-sesame): 브로콜리를 살짝 데쳐 간장이나 소금 없이 볶은 참깨, 들기름, 식초로만 버무린 반찬입니다. 고소한 맛과 신맛이 간을 대신합니다.
 - [양배추 들깨 샐러드](https://bareunbp.com/food/recipes/cabbage-salad): 시판 드레싱 대신 들깨·식초·들기름으로 만든 고소한 샐러드입니다.
 - [오이 초무침](https://bareunbp.com/food/recipes/cucumber-vinegar): 소금에 절이지 않고 식초와 고춧가루로 바로 무치는 아삭한 반찬입니다.
 - [잡곡밥 짓는 법 — 현미·귀리·보리](https://bareunbp.com/food/recipes/multigrain-rice): 흰쌀과 섞어 시작하는 잡곡밥입니다. 식이섬유와 마그네슘을 늘립니다.
